@@ -1,0 +1,179 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {
+
+    };
+    objectVersion = 56;
+    objects = {
+        000000000000000000000001 = {
+            isa = "PBXFileReference";
+            lastKnownFileType = "sourcecode.swift";
+            path = "Matriarchy/Core/App.swift";
+            sourceTree = "<group>";
+        };
+        000000000000000000000002 = {
+            isa = "PBXBuildFile";
+            fileRef = "000000000000000000000001";
+        };
+        000000000000000000000003 = {
+            isa = "PBXFileReference";
+            lastKnownFileType = "sourcecode.swift";
+            path = "Matriarchy/Cosmos/Cosmos.swift";
+            sourceTree = "<group>";
+        };
+        000000000000000000000004 = {
+            isa = "PBXBuildFile";
+            fileRef = "000000000000000000000003";
+        };
+        000000000000000000000005 = {
+            isa = "PBXFileReference";
+            lastKnownFileType = "sourcecode.swift";
+            path = "Matriarchy/Journal/Journal.swift";
+            sourceTree = "<group>";
+        };
+        000000000000000000000006 = {
+            isa = "PBXBuildFile";
+            fileRef = "000000000000000000000005";
+        };
+        000000000000000000000007 = {
+            isa = "PBXFileReference";
+            lastKnownFileType = "sourcecode.swift";
+            path = "Matriarchy/Library/Library.swift";
+            sourceTree = "<group>";
+        };
+        000000000000000000000008 = {
+            isa = "PBXBuildFile";
+            fileRef = "000000000000000000000007";
+        };
+        000000000000000000000009 = {
+            isa = "PBXFileReference";
+            lastKnownFileType = "sourcecode.swift";
+            path = "Matriarchy/Profile/Profile.swift";
+            sourceTree = "<group>";
+        };
+        00000000000000000000000A = {
+            isa = "PBXBuildFile";
+            fileRef = "000000000000000000000009";
+        };
+        00000000000000000000000B = {
+            isa = "PBXFileReference";
+            lastKnownFileType = "sourcecode.swift";
+            path = "Matriarchy/Today/Today.swift";
+            sourceTree = "<group>";
+        };
+        00000000000000000000000C = {
+            isa = "PBXBuildFile";
+            fileRef = "00000000000000000000000B";
+        };
+        00000000000000000000000D = {
+            isa = "PBXFileReference";
+            explicitFileType = "wrapper.application";
+            path = "MATRIARCHY.app";
+            sourceTree = "BUILT_PRODUCTS_DIR";
+        };
+        00000000000000000000000E = {
+            isa = "PBXGroup";
+            children = ("00000000000000000000000D");
+            sourceTree = "<group>";
+            name = "Products";
+        };
+        00000000000000000000000F = {
+            isa = "PBXSourcesBuildPhase";
+            files = ("000000000000000000000002", "000000000000000000000004", "000000000000000000000006", "000000000000000000000008", "00000000000000000000000A", "00000000000000000000000C");
+            buildActionMask = 2147483647;
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        000000000000000000000010 = {
+            isa = "XCBuildConfiguration";
+            name = "Debug";
+            buildSettings = {
+                PRODUCT_BUNDLE_IDENTIFIER = "com.ls2studio.matriarchy";
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                GENERATE_INFOPLIST_FILE = "YES";
+                INFOPLIST_KEY_UILaunchScreen_Generation = "YES";
+                INFOPLIST_KEY_UIApplicationSceneManifest_Generation = "YES";
+                CURRENT_PROJECT_VERSION = "1";
+                MARKETING_VERSION = "0.1";
+                TARGETED_DEVICE_FAMILY = "1";
+                CODE_SIGN_STYLE = "Automatic";
+            };
+        };
+        000000000000000000000011 = {
+            isa = "XCBuildConfiguration";
+            name = "Release";
+            buildSettings = {
+                PRODUCT_BUNDLE_IDENTIFIER = "com.ls2studio.matriarchy";
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                GENERATE_INFOPLIST_FILE = "YES";
+                INFOPLIST_KEY_UILaunchScreen_Generation = "YES";
+                INFOPLIST_KEY_UIApplicationSceneManifest_Generation = "YES";
+                CURRENT_PROJECT_VERSION = "1";
+                MARKETING_VERSION = "0.1";
+                TARGETED_DEVICE_FAMILY = "1";
+                CODE_SIGN_STYLE = "Automatic";
+            };
+        };
+        000000000000000000000012 = {
+            isa = "XCConfigurationList";
+            buildConfigurations = ("000000000000000000000010", "000000000000000000000011");
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = "Release";
+        };
+        000000000000000000000013 = {
+            isa = "PBXNativeTarget";
+            name = "MATRIARCHY";
+            productName = "MATRIARCHY";
+            productReference = "00000000000000000000000D";
+            productType = "com.apple.product-type.application";
+            buildPhases = ("00000000000000000000000F");
+            buildRules = ();
+            dependencies = ();
+            buildConfigurationList = "000000000000000000000012";
+        };
+        000000000000000000000014 = {
+            isa = "PBXGroup";
+            children = ("000000000000000000000001", "000000000000000000000003", "000000000000000000000005", "000000000000000000000007", "000000000000000000000009", "00000000000000000000000B", "00000000000000000000000E");
+            sourceTree = "<group>";
+        };
+        000000000000000000000015 = {
+            isa = "XCBuildConfiguration";
+            name = "Debug";
+            buildSettings = {
+                SDKROOT = "iphoneos";
+                IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+                SWIFT_VERSION = "5.0";
+                CLANG_ENABLE_MODULES = "YES";
+            };
+        };
+        000000000000000000000016 = {
+            isa = "XCBuildConfiguration";
+            name = "Release";
+            buildSettings = {
+                SDKROOT = "iphoneos";
+                IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+                SWIFT_VERSION = "5.0";
+                CLANG_ENABLE_MODULES = "YES";
+            };
+        };
+        000000000000000000000017 = {
+            isa = "XCConfigurationList";
+            buildConfigurations = ("000000000000000000000015", "000000000000000000000016");
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = "Release";
+        };
+        000000000000000000000018 = {
+            isa = "PBXProject";
+            mainGroup = "000000000000000000000014";
+            targets = ("000000000000000000000013");
+            productRefGroup = "00000000000000000000000E";
+            developmentRegion = "en";
+            knownRegions = ("en", "Base");
+            projectDirPath = "";
+            projectRoot = "";
+            compatibilityVersion = "Xcode 14.0";
+            buildConfigurationList = "000000000000000000000017";
+        };
+    };
+    rootObject = "000000000000000000000018";
+}
